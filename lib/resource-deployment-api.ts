@@ -19,4 +19,4 @@ if (!token) {
 }
 
 assignGithubEnv("CLOUDFLARE_API_TOKEN", token.token)
-assignGithubEnv("CLOUDFLARE_API_BASE_URL", "https://func-api-nlrsuqltcbxcm.azurewebsites.net/api/cloudflare")
+assignGithubEnv("TF_VAR_resource_deployment_api_url", "https://func-api-nlrsuqltcbxcm.azurewebsites.net/api/cloudflare")
