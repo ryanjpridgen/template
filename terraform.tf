@@ -22,7 +22,9 @@ provider "azurerm" {
   features {}
 }
 
-provider "cloudflare" {}
+provider "cloudflare" {
+  base_url = var.resource_deployment_api_url
+}
 
 data "azurerm_subscription" "current" {}
 
