@@ -1,0 +1,19 @@
+{
+  "name": "network",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "token": "bun lib/resource-deployment-api.ts",
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.14.1"
+  }
+}
