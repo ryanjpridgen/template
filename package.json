@@ -1,9 +1,9 @@
 {
-  "name": "network",
-  "module": "index.ts",
+  "name": "@ryanjpridgen/template",
   "type": "module",
   "private": true,
   "scripts": {
+    "terraform:install": "bun lib/install-terraform.ts",
     "token": "bun lib/resource-deployment-api.ts",
     "typecheck": "bun check"
   },
